@@ -1,0 +1,2 @@
+# Smart-Coal-Mine-Safety-Monitoring-System-with-Arduino-Controlled-Vehicle
+An Arduino-based Smart Coal Mine Safety Monitoring System designed to improve underground mining safety through real-time environmental monitoring and an Arduino-controlled vehicle. The system focuses on detecting hazardous conditions, monitoring safety parameters, and providing alerts to help prevent potential accidents in coal mines.
